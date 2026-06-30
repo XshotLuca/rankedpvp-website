@@ -1,0 +1,21 @@
+{
+  "name": "minecraft-website",
+  "version": "1.0.0",
+  "description": "Leaderboard für Minecraft Stats",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.0.0",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.4",
+    "ssh2": "^1.14.0",
+    "ssh2-sftp-client": "^12.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
